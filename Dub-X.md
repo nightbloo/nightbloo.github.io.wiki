@@ -19,7 +19,10 @@ There are a few ways to install Dub X.
 * Chrome Extension
 * User.JS extension
 * Bookmark
-You can find more info on how to use each method on the Dub X website <https://dubx.net/>
+
+You can find more info on how to use each method on the Dub X website
+
+ <https://dubx.net/>
 
 ## Feature demos
 ### Autovote
