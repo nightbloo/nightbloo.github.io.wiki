@@ -5,7 +5,7 @@ As part of Dub X you can link to css to change how dubtrack looks. Most people d
 
 For the nightblue3 dubtrack room we made a custom css style that we feel you will enjoy.
 
-If you only use the base css that you get from `https://nb3x.nl/chooser.php` then you should something that looks like this.
+If you only use the base css that you get from `https://nb3x.nl/chooser.php` then you should end up with something that looks like this.
 ![What the base css looks like](http://i.imgur.com/3oQ69d4.jpg)
 We have the chat split ever so slightly, we think you will like it.
 
