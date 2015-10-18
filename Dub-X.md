@@ -26,6 +26,7 @@ You can find more info on how to use each method on the Dub X website
 
 ## Feature demos
 How to open the Sub X settings.
+
 ![Dub X settings](http://i.imgur.com/VOauIP7.gif)
 
 ### Autovote
