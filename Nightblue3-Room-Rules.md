@@ -1,0 +1,52 @@
+# NightBlue3 Community Rules
+
+This community plays EDM, TRAP, Pop, Chill, and Moist. Other genres have a high chance of being skipped so please follow the guidelines.
+
+Please understand that we have an Overplayed (OP) and a blacklist songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
+
+### Popular EDM genres:
+* Electronic Chill (Chillstep, trill, electronic-indie, chill trap)
+* Drum & Bass
+* Trap
+* Future
+* House
+* Trance
+
+Moist = A solid 10/10 song that does not fit into the other genres. Mod’s will be the judge of this.
+
+Troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often. Off stream, troll songs will be skipped unless a staff member says it’s okay.
+
+### Song Skipping
+The rules for skipping during stream and when NightBlue3 is streaming are different.
+##### During stream:
+If songs if NightBlue3 doesn’t like the song for any reason he may skip the song.
+If your song gets skipped by NightBlue3 during the stream, there isn’t anything we can do.
+
+##### Off stream:
+If they are voted terrible by the staff or if they reach a certain amount of negative points:
+* Under 100 users = -10
+* Under 250 users = -20
+* Under 500 users = -30
+* Under 750 users = -40
+
+### Song Length
+Songs may not be longer than 6 minutes. We have a hard cap on the song length of 6 minutes and 30 seconds because we understand that a lot of songs go just over 6 minutes. Please try to keep the songs under the given limit.
+
+### SFW policy
+We want to keep our community Save for Work (SFW) so any song dreamed Not Safe for Work (NSFW) are not allowed.
+
+> **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
+
+Please know that braking this rule can result in a permanent ban from the community.
+
+### Miscellaneous
+* Do not ask for people’s ages.
+* Please speak only English in chat!
+* Please keep the spam & emote/emoji spam to a minimum.
+* Do not advertise your community.
+* Do not self-promote any of your own music.
+* Do not ask for skips. 
+  * You will get one warning then a 15 minute mute.
+  * Asking again after a mute will result in a temporary ban.
+* If you do not like a song down vote it and do not say anything in chat. Saying that a song is bad is treated the same as if you asked for a skip.
+
