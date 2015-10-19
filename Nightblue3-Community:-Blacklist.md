@@ -1,7 +1,7 @@
 # Blacklist
 Songs on this list are not allowed to be played at anytime.
 
-Playing a song on this list may result in a ban.
+Playing a song on this list may result in a **ban**.
 
 * Zhu - Faded (Official Video)
 * Nirvana - Girls
