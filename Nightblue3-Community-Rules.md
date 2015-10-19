@@ -30,7 +30,9 @@ If they are voted terrible by the staff or if they reach a certain amount of neg
 * Under 750 users = -40
 
 ### Song Length
-Songs may not be longer than 6 minutes. We have a hard cap on the song length of 6 minutes and 30 seconds because we understand that a lot of songs go just over 6 minutes. Please try to keep the songs under the given limit.
+Songs may not be longer than **6 minutes**.
+
+We have a hard cap on the song length of 6 minutes and 30 seconds because we understand that a lot of songs go just over 6 minutes. Please try to keep the songs under the given limit.
 
 ### SFW policy
 We want to keep our community Save for Work (SFW) so any song dreamed Not Safe for Work (NSFW) are not allowed.
