@@ -2,7 +2,7 @@
 
 This community plays EDM, TRAP, Pop, Chill, and Moist. Other genres have a high chance of being skipped so please follow the guidelines.
 
-Please understand that we have an Overplayed (OP) and a blacklist, songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
+Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overplayed-List]] and a [[blacklist|Nightblue3-Community:-Blacklist]], songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
 
 ### Popular EDM genres:
 * Electronic Chill (Chillstep, trill, electronic-indie, chill trap)
