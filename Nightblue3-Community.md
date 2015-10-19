@@ -16,3 +16,5 @@ The Nightblue3 Community has a few other places to hang out.
 * Teamspeak: IP ts3.deserte.eu
 * Dubtrack: https://www.dubtrack.fm/join/nightblue3
 * BAND: http://bit.ly/NB3band
+
+Netux was here <3
