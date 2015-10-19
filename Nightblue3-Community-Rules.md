@@ -12,7 +12,7 @@ Please understand that we have an Overplayed (OP) and a blacklist songs on each 
 * House
 * Trance
 
-Moist = A solid 10/10 song that does not fit into the other genres. Mod’s will be the judge of this.
+**Moist**: A solid 10/10 song that does not fit into the other genres. Mod’s will be the judge of this.
 
 Troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often. Off stream, troll songs will be skipped unless a staff member says it’s okay.
 
