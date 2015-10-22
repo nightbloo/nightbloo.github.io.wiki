@@ -1,6 +1,6 @@
 # NightBlue3 Community Rules
 
-This community plays **EDM**, **TRAP**, **Pop**, **Chill**, and **Moist**. Other genres have a high chance of being skipped so please follow the guidelines.
+This community plays **EDM**, **TRAP**, **Chill**, and **Moist**. Other genres have a high chance of being skipped so please follow the guidelines.
 
 Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overplayed-List]] and a [[blacklist|Nightblue3-Community:-Blacklist]], songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
 
