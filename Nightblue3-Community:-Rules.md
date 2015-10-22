@@ -20,7 +20,7 @@ On Stream troll songs will be skipped while NightBlue3 is streaming unless he sa
 Off stream, troll songs will be skipped unless a staff member says it’s okay.
 
 ### Song Skipping
-The rules for skipping during stream and when NightBlue3 is streaming are different.
+The rules for skipping during stream and when NightBlue3 is not streaming are different.
 ##### During stream:
 If songs if NightBlue3 doesn’t like the song for any reason he may skip the song.
 If your song gets skipped by NightBlue3 during the stream, there isn’t anything we can do.
