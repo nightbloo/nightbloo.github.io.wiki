@@ -6,8 +6,10 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * TheFatRat - Unity
 * TheFatRat - Time Lapse
 * TheFatRat - Windfall
+* TheFatRat - Never Be Alone
 * Wiz Khalifa - See you again 
 * Phoebe Ryan - Mine (and remixes)
+* Phoebe Ryan - Ignition / Do You... (R.Kelly / Miguel Cover)
 * DJ Okawari - Flower Dance
 * Dev feat. Fabolous - Kiss My Lips (DJ Kue Remix)
 * Timmy Trumpet & Savage - Freaks
@@ -29,7 +31,6 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * DJs From Mars - Phat Ass Drop
 * Avicii - Waiting For Love
 * Lost Frequencies - Are You With Me
-* TheFatRat - Never Be Alone
 * Cheat Codes - Visions (Boehm Remix)
 * AronChupa - I'm an Albatraoz
 * Sean&Bobo - Domination
