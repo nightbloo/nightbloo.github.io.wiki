@@ -49,7 +49,7 @@ Please know that braking this rule can result in a permanent ban from the commun
 * Please speak only English in chat!
 * Please keep the spam & emote/emoji spam to a minimum.
 * Do not advertise your community.
-* Do not self-promote any of your own music.
+* Do not play or self-promote any of your own music.
 * Do not ask for skips. 
   * You will get one warning then a 15 minute mute.
   * Asking again after a mute will result in a temporary ban.
