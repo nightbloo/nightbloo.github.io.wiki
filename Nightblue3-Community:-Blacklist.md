@@ -20,4 +20,4 @@ Playing a song on this list may result in a **ban**.
 * Alesso Vs Cazzette - Clash & Beam Me Up (The Kovacs Brothers Mashup Remix)
 * DJ Snake & AlunaGeorge - You Know You Like It
 
-All forms of Hardstyle are also included in this list. Some times Nightblue3 will allow one to play but rarely.
+All forms of Hardstyle and Nightcore are also included in this list. Some times Nightblue3 will allow one to play but rarely.
