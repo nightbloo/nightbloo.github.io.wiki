@@ -46,5 +46,5 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Lindsey Stirling's songs
 
 * Abstract - Neverland (ft. Ruth B) prod. by Blulake
-* LIGHTS - Siberia(OVERGLOW Remix)
-* Kaskade - Disarm you(Illenium Remix)
+* LIGHTS - Siberia (OVERGLOW Remix)
+* Kaskade - Disarm you (Illenium Remix)
