@@ -43,6 +43,7 @@ We want to keep our community Save for Work (SFW) so any song deemed Not Safe fo
 > **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 
 **This also applies to chat**
+
 Please know that breaking this rule can result in a permanent ban from the community.
 
 ### Miscellaneous
