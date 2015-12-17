@@ -38,11 +38,12 @@ Songs may not be longer than **6 minutes**.
 We have a hard cap on the song length of 6 minutes and 30 seconds because we understand that a lot of songs go just over 6 minutes. Please try to keep the songs under the given limit.
 
 ### SFW policy
-We want to keep our community Save for Work (SFW) so any song dreamed Not Safe for Work (NSFW) are not allowed.
+We want to keep our community Save for Work (SFW) so any song deemed Not Safe for Work (NSFW) are not allowed.
 
 > **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 
-Please know that braking this rule can result in a permanent ban from the community.
+**This also applies to chat**
+Please know that breaking this rule can result in a permanent ban from the community.
 
 ### Miscellaneous
 * Do not ask for people’s ages.
