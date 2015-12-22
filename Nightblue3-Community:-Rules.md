@@ -50,6 +50,7 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * Do not ask for people’s ages.
 * Please speak only English in chat!
 * Please keep the spam & emote/emoji spam to a minimum.
+* AMV's will get skipped.
 * Do not advertise your community.
 * Do not play or self-promote any of your own music or videos.
 * Do not ask for skips. 
