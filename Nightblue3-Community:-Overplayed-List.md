@@ -36,7 +36,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Phoebe Ryan - Mine (and remixes)
 * Sean&Bobo - Domination
 * Stonebank - Stronger
-* The Eden Project - XO
+* The Eden Project - XO (and remixes)
 * TheFatRat - Never Be Alone
 * TheFatRat - Time Lapse
 * TheFatRat - Unity
@@ -45,6 +45,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Timmy Trumpet & Savage - Freaks
 * Tristam & Braken - Flight
 * Tujamo - Darth Theme (Original Mix)
+* Vanic x K.Flay - Make Me Fade
 * Virtual Riot - Idols (EDM Mashup)
 * Will Smith - Fresh Prince Of Bel Air (Le Boeuf Remix)
 * Wiz Khalifa - See you again 
