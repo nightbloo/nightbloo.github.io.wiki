@@ -10,6 +10,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Avicii - Waiting For Love
 * AVICII & RICK ASTLEY 2014 - Never Gonna Wake Up (Mashup)
 * Bastille - Pompeii (and remixes)
+* Black Coast - TRNDSTTR (Lucian Remix)
 * Bombs Away - Drunk Arcade
 * Cheat Codes - Visions (Boehm Remix)
 * Darude - Sandstorm
