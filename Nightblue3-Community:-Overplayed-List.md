@@ -44,8 +44,8 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Galantis - Runaway (U & I) (and remixes)
 * Will Smith - Fresh Prince Of Bel Air (Le Boeuf Remix)
 * Lindsey Stirling's songs
-
 * Abstract - Neverland (ft. Ruth B) prod. by Blulake
 * LIGHTS - Siberia (OVERGLOW Remix)
 * Kaskade - Disarm you (Illenium Remix)
 * Yiruma - River Flows In You (Skullee remix)
+* The Eden Project - XO
