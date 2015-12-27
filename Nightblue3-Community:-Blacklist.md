@@ -3,22 +3,22 @@ Songs on this list are not allowed to be played at anytime.
 
 Playing a song on this list may result in a **ban**.
 
-* Zhu - Faded (Official Video)
-* Nirvana - Girls
-* Wamdue Project - King of my Castle
-* DyE - Fantasy
-* S3RL - Bass Slut
-* DJ Snake & Lil Jon - Turn Down For What
+* Alesso Vs Cazzette - Clash & Beam Me Up (The Kovacs Brothers Mashup Remix)
 * Benny Benassi - Satisfaction
-* The Crystal Method - Over it
+* DJ Snake & AlunaGeorge - You Know You Like It
+* DJ Snake & Lil Jon - Turn Down For What
+* DyE - Fantasy
 * ERA/Darude - Amenostorm
 * IceJJFish
-* Neon Hitch - Fuck u betta
 * Martin Garrix - Proxy (EDM Ladies video)
-* R3HAB & KSHMR - Karate (Official Music Video)
-* Tujamo - Booty Bounce (Official Music Video)
-* Alesso Vs Cazzette - Clash & Beam Me Up (The Kovacs Brothers Mashup Remix)
-* DJ Snake & AlunaGeorge - You Know You Like It
+* Neon Hitch - Fuck u betta
+* Nirvana - Girls
 * Pegboard Nerds - Pink Cloud (feat. Max Collins) [Monstercat Official Music Video]
+* R3HAB & KSHMR - Karate (Official Music Video)
+* S3RL - Bass Slut
+* The Crystal Method - Over it
+* Tujamo - Booty Bounce (Official Music Video)
+* Wamdue Project - King of my Castle
+* Zhu - Faded (Official Video)
 
 All forms of Hardstyle and Nightcore are also included in this list. Some times Nightblue3 will allow one to play but rarely.
