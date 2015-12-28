@@ -47,6 +47,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Timmy Trumpet & Savage - Freaks
 * Tristam & Braken - Flight
 * Tujamo - Darth Theme (Original Mix)
+* Vanic x K.Flay - Can't Sleep
 * Vanic x K.Flay - Make Me Fade
 * Virtual Riot - Idols (EDM Mashup)
 * Will Smith - Fresh Prince Of Bel Air (Le Boeuf Remix)
