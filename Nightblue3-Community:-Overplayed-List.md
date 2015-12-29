@@ -38,6 +38,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Phoebe Ryan - Mine (and remixes)
 * Sean&Bobo - Domination
 * Stonebank - Stronger
+* Teminite & Panda Eyes - Highscore
 * The Eden Project - XO (and remixes)
 * TheFatRat - Never Be Alone
 * TheFatRat - Time Lapse
