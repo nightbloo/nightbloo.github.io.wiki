@@ -16,7 +16,6 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Darude - Sandstorm
 * Dev feat. Fabolous - Kiss My Lips (DJ Kue Remix)
 * Different Heaven ft. ReesaLunn - Pentakill
-* DJ Okawari - Flower Dance
 * DJ Snake & AlunaGeorge - You Know You Like It
 * DJs From Mars - Phat Ass Drop
 * Dr. Dre - The Next Episode (San Holo Remix)
@@ -35,7 +34,6 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Mattafix - Big City Life
 * Pegboard Nerds - Swamp Thing
 * Phoebe Ryan - Ignition / Do You... (R.Kelly / Miguel Cover)
-* Phoebe Ryan - Mine (and remixes)
 * Sean&Bobo - Domination
 * Stonebank - Stronger
 * Teminite & Panda Eyes - Highscore
