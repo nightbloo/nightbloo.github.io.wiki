@@ -5,6 +5,7 @@ Playing a song on this list may result in a **ban**.
 
 * Alesso Vs Cazzette - Clash & Beam Me Up (The Kovacs Brothers Mashup Remix)
 * Benny Benassi - Satisfaction
+* Caravan Palace - Lone Digger [Clip officiel]
 * DJ Snake & AlunaGeorge - You Know You Like It
 * DJ Snake & Lil Jon - Turn Down For What
 * DyE - Fantasy
@@ -20,6 +21,5 @@ Playing a song on this list may result in a **ban**.
 * Tujamo - Booty Bounce (Official Music Video)
 * Wamdue Project - King of my Castle
 * Zhu - Faded (Official Video)
-* Caravan Palace - Lone Digger [Clip officiel]
 
 All forms of Hardstyle and Nightcore are also included in this list. Some times Nightblue3 will allow one to play but rarely.
