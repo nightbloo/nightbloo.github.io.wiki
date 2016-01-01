@@ -20,6 +20,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * DJs From Mars - Phat Ass Drop
 * Dr. Dre - The Next Episode (San Holo Remix)
 * Eiffel 65 - Blue (KNY Factory Remix)
+* Fetty Wap - Trap Queen (and remixes)
 * Fox Stevenson - Sandblast
 * Foxsky - Kirby Smash
 * Galantis - Runaway (U & I) (and remixes)
