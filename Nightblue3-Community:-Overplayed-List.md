@@ -3,18 +3,20 @@ We update this list over time any song on this list will be skipped unless allow
 
 When Nightblue3 is streaming the OP list is not in effect but please understand that he may skip songs if they are played too much. It's best to avoid songs on this list when Nightblue3 is streaming.
 
-* Abstract - Neverland (ft. Ruth B) prod. by Blulake
+(Songs marked with ## are newer added songs that have a higher chance to get skipped than the older ones)
+
+* Abstract - Neverland (ft. Ruth B) prod. by Blulake ##
 * Alan Walker - Fade
 * AronChupa - I'm an Albatraoz
 * ASAP Music - Epic Sax Guy (Cruzo Remix)
 * Avicii - Waiting For Love
 * AVICII & RICK ASTLEY 2014 - Never Gonna Wake Up (Mashup)
 * Bastille - Pompeii (and remixes)
-* Black Coast - TRNDSTTR (Lucian Remix)
+* Black Coast - TRNDSTTR (Lucian Remix) ##
 * Bombs Away - Drunk Arcade
 * Cheat Codes - Visions (Boehm Remix)
 * Darude - Sandstorm
-* Dev feat. Fabolous - Kiss My Lips (DJ Kue Remix)
+* Dev feat. Fabolous - Kiss My Lips (DJ Kue Remix) ##
 * Different Heaven ft. ReesaLunn - Pentakill
 * DJ Snake & AlunaGeorge - You Know You Like It
 * DJs From Mars - Phat Ass Drop
@@ -27,8 +29,8 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Hellberg ft. Cozi Zuehlsdorff - The Girl (and Remixes)
 * Imagine Dragons - Warriors
 * Jetta - I'd Love to Change the World (Matstubs Remix)
-* Kaskade - Disarm you (Illenium Remix)
-* LIGHTS - Siberia (OVERGLOW Remix)
+* Kaskade - Disarm you (Illenium Remix) ##
+* LIGHTS - Siberia (OVERGLOW Remix) ## 
 * Lindsey Stirling's songs
 * Lost Frequencies - Are You With Me
 * Major Lazer & DJ Snake - Lean On (feat. MØ)  (All Remixes)
@@ -38,19 +40,19 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Sean&Bobo - Domination
 * Stonebank - Stronger
 * Teminite & Panda Eyes - Highscore
-* The Eden Project - XO (and remixes)
+* The Eden Project - XO (and remixes) ##
 * TheFatRat - Never Be Alone
 * TheFatRat - Time Lapse
 * TheFatRat - Unity
 * TheFatRat - Windfall
-* TheFatRat - Xenogenesis
+* TheFatRat - Xenogenesis ##
 * Timmy Trumpet & Savage - Freaks
 * Tristam & Braken - Flight
 * Tujamo - Darth Theme (Original Mix)
-* Vanic x K.Flay - Can't Sleep
-* Vanic x K.Flay - Make Me Fade
+* Vanic x K.Flay - Can't Sleep ##
+* Vanic x K.Flay - Make Me Fade ##
 * Virtual Riot - Idols (EDM Mashup)
 * Will Smith - Fresh Prince Of Bel Air (Le Boeuf Remix)
 * Wiz Khalifa - See you again 
-* Yiruma - River Flows In You (Skullee remix)
+* Yiruma - River Flows In You (Skullee remix) ##
 * Zelda - A Song of Storms (Deon Custom Remix)
