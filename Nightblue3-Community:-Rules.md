@@ -1,6 +1,6 @@
 # NightBlue3 Community Rules
 
-This community plays **EDM**, **TRAP**, **Chill**, and **Moist**. Other genres have a high chance of being skipped so please follow the guidelines.
+This community plays **TRAP**, **Chill** and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
 
 Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overplayed-List]] and a [[blacklist|Nightblue3-Community:-Blacklist]], songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
 
@@ -12,8 +12,6 @@ Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overpl
 * House
 * Trance
 
-**Moist**: A solid 10/10 song that does not fit into the other genres. Mod’s will be the judge of this.
-
 ##### Troll songs:
 On Stream troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often.
 
@@ -22,11 +20,12 @@ Off stream, troll songs will be skipped unless a staff member says it’s okay.
 ### Song Skipping
 The rules for skipping during stream and when NightBlue3 is not streaming are different.
 ##### During stream:
-If songs if NightBlue3 doesn’t like the song for any reason he may skip the song.
+Mods will remove earrape and anything that isn't music from the queue. Far as music's concerned all genres go and anything is allowed however NightBlue3 does still prefer songs from the main room theme. 
+If NightBlue3 doesn’t like the song for any reason he may skip the song.
 If your song gets skipped by NightBlue3 during the stream, there isn’t anything we can do.
 
 ##### Off stream:
-If they are voted terrible by the staff or if they reach a certain amount of negative points:
+If they are voted terrible by the staff or if they reach a certain amount of negative points (they can be skipped):
 * Under 100 users = -10
 * Under 250 users = -20
 * Under 500 users = -30
@@ -58,4 +57,3 @@ Please know that breaking this rule can result in a permanent ban from the commu
   * You will get one warning then a 15 minute mute.
   * Asking again after a mute will result in a temporary ban.
 * If you do not like a song down vote it and do not say anything in chat. Saying that a song is bad is treated the same as if you asked for a skip.
-
