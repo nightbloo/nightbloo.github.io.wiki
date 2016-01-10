@@ -13,8 +13,6 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * AVICII & RICK ASTLEY 2014 - Never Gonna Wake Up (Mashup)
 * Bastille - Pompeii (and remixes)
 * Black Coast - TRNDSTTR (Lucian Remix) ##
-* Bombs Away - Drunk Arcade
-* Cheat Codes - Visions (Boehm Remix)
 * Darude - Sandstorm
 * Dev feat. Fabolous - Kiss My Lips (DJ Kue Remix) ##
 * Different Heaven ft. ReesaLunn - Pentakill
@@ -26,13 +24,13 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Fox Stevenson - Sandblast
 * Foxsky - Kirby Smash
 * Galantis - Runaway (U & I) (and remixes)
-* Hellberg ft. Cozi Zuehlsdorff - The Girl (and Remixes)
 * Imagine Dragons - Warriors
 * Jetta - I'd Love to Change the World (Matstubs Remix)
 * Kaskade - Disarm you (Illenium Remix) ##
 * LIGHTS - Siberia (OVERGLOW Remix) ## 
 * Lindsey Stirling's songs
 * Lost Frequencies - Are You With Me
+* Major Lazer - Be Together (feat. Wild Belle) (Vanic Remix) ##
 * Major Lazer & DJ Snake - Lean On (feat. MØ)  (All Remixes)
 * Mattafix - Big City Life
 * OMFG - I Love You
