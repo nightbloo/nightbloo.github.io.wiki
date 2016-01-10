@@ -25,6 +25,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Foxsky - Kirby Smash
 * Galantis - Runaway (U & I) (and remixes)
 * Imagine Dragons - Warriors
+* Instrumental Core - The Angels Among Demons [Dubstep]
 * Jetta - I'd Love to Change the World (Matstubs Remix)
 * Kaskade - Disarm you (Illenium Remix) ##
 * LIGHTS - Siberia (OVERGLOW Remix) ## 
