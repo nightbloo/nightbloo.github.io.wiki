@@ -45,6 +45,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Stonebank - Stronger
 * Teminite & Panda Eyes - Highscore
 * The Eden Project - XO (and remixes) ##
+* TheFatRat - Monody (feat. Laura Brehm)
 * TheFatRat - Never Be Alone
 * TheFatRat - Time Lapse
 * TheFatRat - Unity
