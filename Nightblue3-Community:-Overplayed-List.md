@@ -24,6 +24,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Fox Stevenson - Sandblast
 * Foxsky - Kirby Smash
 * Galantis - Runaway (U & I) (and remixes)
+* Hellberg ft. Cozi Zuehlsdorff - The Girl (and Remixes)
 * Imagine Dragons - Warriors
 * Instrumental Core - The Angels Among Demons [Dubstep]
 * Jetta - I'd Love to Change the World (Matstubs Remix)
