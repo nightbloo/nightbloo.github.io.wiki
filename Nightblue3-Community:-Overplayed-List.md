@@ -1,7 +1,7 @@
 # Overplayed Song list
 We update this list over time any song on this list will be skipped unless allowed by mods.
 
-When Nightblue3 is streaming the OP list is not in effect but please understand that he may skip songs if they are played too much. It's best to avoid songs on this list when Nightblue3 is streaming.
+When Nightblue3 is streaming the OP list is not in effect but please understand that he may skip songs if they are played too much. It's best to avoid songs on this list when Nightblue3 is streaming. Please do not play Phoebe Ryan - Mine (Illenium Remix) during streams NB will skip this song every time, don't waste your time.
 
 (Songs marked with ## are newer added songs that have a higher chance to get skipped than the older ones)
 
