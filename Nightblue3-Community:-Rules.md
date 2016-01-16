@@ -15,10 +15,13 @@ Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overpl
 ##### Troll songs:
 On Stream troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often.
 
+Sidenote: Kappa and Troll songs can be added to the queue only 2-3 hours before the stream(if they play before the stream you may get skipped) starts otherwise the djs that pick them will be punished with a 60 minute ban, after stream we will clean the queue of troll songs so resort to a normal song right after your "Troll/Kappasong" if you dont want to lose your spot in the queue. 
+
 Off stream, troll songs will be skipped unless a staff member says it’s okay.
 
 ### Song Skipping
 The rules for skipping during stream and when NightBlue3 is not streaming are different.
+
 ##### During stream:
 Mods will remove earrape and anything that isn't music from the queue. Far as music's concerned all genres go and anything is allowed however NightBlue3 does still prefer songs from the main room theme. 
 If NightBlue3 doesn’t like the song for any reason he may skip the song.
