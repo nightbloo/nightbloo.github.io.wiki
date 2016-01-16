@@ -5,4 +5,5 @@
 * [[BlackList|Nightblue3-Community:-Blacklist]]
 
 ##### [[DubX|Dub-X]]
+* [[Installing|DubX:-Installing-DubX]]
 * [[Custom CSS|Custom-CSS]]
