@@ -15,14 +15,7 @@ Dub X is an extension for dubtrack that adds some things to the site.
 The Dub X team is working on new things and more info will be added here soon after they add more stuff.
 
 ## Installing
-There are a few ways to install Dub X.
-* Chrome Extension
-* User.JS extension
-* Bookmark
-
-You can find more info on how to use each method on the Dub X website
-
- <https://dubx.net/>
+Take a look at our [[installing DubX|DubX:-Installing-DubX]] page.
 
 ## Feature demos
 How to open the Dub X settings.
