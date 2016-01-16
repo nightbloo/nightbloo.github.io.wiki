@@ -23,3 +23,6 @@ Playing a song on this list may result in a **ban**.
 * Zhu - Faded (Official Video)
 
 All forms of Hardstyle and Nightcore are also included in this list. Some times Nightblue3 will allow one to play but rarely.
+
+##### Short links
+This Page: http://git.io/vWJc7
