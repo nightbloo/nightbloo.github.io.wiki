@@ -52,7 +52,8 @@ Please know that breaking this rule can result in a permanent ban from the commu
 
 ### Miscellaneous
 * Do not ask for people’s ages.
-* Please speak only English in chat!
+* Please speak only English in chat!'
+* Please keep songs their main lyrics in english as well. Otherwise they have a high chance on being skipped.
 * Please keep the spam & emote/emoji spam to a minimum.
 * AMV's will get skipped.
 * Dont impersonate other people.(may result in a ban)
