@@ -5,7 +5,7 @@ Playing a song on this list may result in a **ban**.
 
 * Alesso Vs Cazzette - Clash & Beam Me Up (The Kovacs Brothers Mashup Remix)
 * Benny Benassi - Satisfaction
-* Caravan Palace - Lone Digger [Clip officiel]
+* Caravan Palace - Lone Digger [Official clip]
 * DJ Snake & AlunaGeorge - You Know You Like It
 * DJ Snake & Lil Jon - Turn Down For What
 * DyE - Fantasy
