@@ -6,6 +6,7 @@ Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overpl
 
 ##### Short links
 This Page: https://git.io/vWJnY
+* Genres: https://git.io/vWJnY#popular-edm-genres
 * Skiping: https://git.io/vWJnY#song-skipping
 * Song Length: https://git.io/vWJnY#song-length
 * SFW: https://git.io/vWJnY#sfw-policy
