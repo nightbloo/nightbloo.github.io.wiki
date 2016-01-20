@@ -4,6 +4,13 @@ This community plays **TRAP**, **Chill** and **EDM**. Other genres have a high c
 
 Please understand that we have an [[Overplayed (OP)|Nightblue3-Community:-Overplayed-List]] and a [[blacklist|Nightblue3-Community:-Blacklist]], songs on each list will be skipped with out warning. Songs on the blacklist may result in a ban.
 
+##### Short links
+This Page: https://git.io/vWJnY
+* Skiping: https://git.io/vWJnY#song-skipping
+* Song Length: https://git.io/vWJnY#song-length
+* SFW: https://git.io/vWJnY#sfw-policy
+* Miscellaneous: https://git.io/vWJnY#miscellaneous
+
 ### Popular EDM genres:
 * Electronic Chill (trip hop, nu jazz, ambient house, basically any downtempo electronica)
 * Drum & Bass
@@ -63,10 +70,3 @@ Please know that breaking this rule can result in a permanent ban from the commu
   * You will get one warning then a 15 minute mute.
   * Asking again after a mute will result in a temporary ban.
 * If you do not like a song down vote it and do not say anything in chat. Saying that a song is bad is treated the same as if you asked for a skip.
-
-##### Short links
-This Page: https://git.io/vWJnY
-* Skiping: https://git.io/vWJnY#song-skipping
-* Song Length: https://git.io/vWJnY#song-length
-* SFW: https://git.io/vWJnY#sfw-policy
-* Miscellaneous: https://git.io/vWJnY#miscellaneous
