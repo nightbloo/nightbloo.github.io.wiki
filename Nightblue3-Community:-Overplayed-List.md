@@ -43,6 +43,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 * Pegboard Nerds - Swamp Thing
 * Phoebe Ryan - Ignition / Do You... (R.Kelly / Miguel Cover)
 * Sean&Bobo - Domination
+* Shawn Wasabi - HOTTO DOGU ##
 * Stonebank - Stronger
 * Teminite & Panda Eyes - Highscore
 * The Eden Project - XO (and remixes) ##
