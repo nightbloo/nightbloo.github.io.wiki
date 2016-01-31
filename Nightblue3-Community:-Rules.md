@@ -61,6 +61,7 @@ We want to keep our community Save for Work (SFW) so any song deemed Not Safe fo
 Please know that breaking this rule can result in a permanent ban from the community.
 
 ### Miscellaneous
+* You will be required to attain 10 dubs before you can post images in chat. Failure to do so will result in an atuo 5 minute mute.
 * Do not ask for people’s ages.
 * Please speak only English in chat!'
 * Please keep songs their main lyrics in english as well. Otherwise they have a high chance on being skipped.
