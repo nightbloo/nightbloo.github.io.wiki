@@ -26,6 +26,7 @@ This Page: https://git.io/vWJnY
 ###### On Stream:
 Troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often.
 Kappa and Troll songs can be added to the queue 1-2 hours before the stream starts. If they play before the stream you may get skipped.
+If you have 2 Kappa/Troll-songs in a row your whole DJ-Queue will get removed.
 
 ###### Off Stream:
 Djs that queue Kappa and Troll songs will be punished with a 60 minute ban.
