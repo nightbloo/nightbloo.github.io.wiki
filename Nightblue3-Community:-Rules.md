@@ -8,11 +8,11 @@ Earrape songs result in a permanent ban from the Community(even if only queued).
 
 ##### Short links
 This Page: https://git.io/vWJnY
-* Genres: https://git.io/vWJnY#popular-edm-genres
-* Skiping: https://git.io/vWJnY#song-skipping
-* Song Length: https://git.io/vWJnY#song-length
-* SFW: https://git.io/vWJnY#sfw-policy
-* Miscellaneous: https://git.io/vWJnY#miscellaneous
+* [Genres](#popular-edm-genres): https://git.io/vWJnY#popular-edm-genres
+* [Skiping](#song-skipping): https://git.io/vWJnY#song-skipping
+* [Song Length](#song-length): https://git.io/vWJnY#song-length
+* [SFW](#sfw-policy): https://git.io/vWJnY#sfw-policy
+* [Miscellaneous](#miscellaneous): https://git.io/vWJnY#miscellaneous
 
 ### Popular EDM genres:
 * Electronic Chill (trip hop, nu jazz, ambient house, basically any downtempo electronica)
