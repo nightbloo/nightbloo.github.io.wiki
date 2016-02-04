@@ -57,7 +57,7 @@ We want to keep our community Save for Work (SFW) so any song deemed Not Safe fo
 
 > **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 
-**This also applies to chat**
+**This also applies to chat and user avatars!**
 
 Please know that breaking this rule can result in a permanent ban from the community.
 
@@ -74,4 +74,7 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * Do not ask for skips. 
   * You will get one warning then a 15 minute mute.
   * Asking again after a mute will result in a temporary ban.
-* If you do not like a song down vote it and do not say anything in chat. Saying that a song is bad is treated the same as if you asked for a skip.
+
+> Please understand that we respect your opinion but saying you do not like a song does not add anything of value to the chat. Please just **downvote or mute** the song if you do not like it. Doing other wise will just spam the chat and be treated as having asked for a skip.
+
+> We understand that you may not agree with the what or how the staff are doing their job. Trash talking the staff will do no good if you have a concern voice yourself in a more constructive way. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the mods you will be **banned from the community permanently**.
