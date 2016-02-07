@@ -31,6 +31,7 @@ If you have 2 Kappa/Troll-songs in a row your whole DJ-Queue will get removed.
 ###### Off Stream:
 Djs that queue Kappa and Troll songs will be punished with a 60 minute ban.
 After stream ends mods will clean the queue of troll songs so resort to a normal song right after your "Troll/Kappasong" if you dont want to lose your spot in the queue. 
+Be aware that (only) queueing a Hatespeech/Racist/offensive song may result in a Permanent Ban from the Community.
 
 ### Song Skipping
 The rules for skipping during stream and when NightBlue3 is not streaming are different.
