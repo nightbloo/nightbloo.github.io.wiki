@@ -66,10 +66,10 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * You will be required to attain 10 dubs before you can post images in chat. Failure to do so will result in an auto 5 minute mute.
 * Do not ask for people’s ages.
 * Please speak only English in chat!'
-* Please keep songs their main lyrics in english as well. Otherwise they have a high chance on being skipped.
+* Please keep songs with their main lyrics in english as well. Otherwise they have a high chance of being skipped.
 * Please keep the spam & emote/emoji spam to a minimum.
 * AMV's will get skipped.
-* Dont impersonate other people.(may result in a ban)
+* Don't impersonate other people.(may result in a ban)
 * Do not advertise your community.
 * Do not play or self-promote any of your own music or videos.
 * Do not ask for skips. 
