@@ -26,7 +26,9 @@ This Page: https://git.io/vWJnY
 
 If you are a Producer and you want to play your songs here contact one of the managers or above to review your music. If they agree you may be able to play it, but advertising it constantly in the chat should be not done.
 
-##### Troll songs:
+
+
+#### Troll songs:
 ###### On Stream:
 Troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often.
 Kappa and Troll songs can be added to the queue 1-2 hours before the stream starts. If they play before the stream you may get skipped.
