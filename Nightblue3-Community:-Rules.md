@@ -22,11 +22,6 @@ This Page: https://git.io/vWJnY
 * House
 * Trance
 
-### For Producers
-
-If you are a Producer and you want to play your songs here contact one of the managers or above to review your music. If they agree you may be able to play it, but advertising it constantly in the chat should be not done.
-
-
 
 #### Troll songs:
 ###### On Stream:
@@ -58,6 +53,10 @@ If they are voted terrible by the staff or if they reach a certain amount of neg
 Songs may not be longer than **6 minutes**.
 
 We have a hard cap on the song length of 6 minutes and 30 seconds because we understand that a lot of songs go just over 6 minutes. Please try to keep the songs under the given limit.
+
+### For Producers
+
+If you are a Producer and you want to play your songs here contact one of the managers or above to review your music. If they agree you will be able to play your music. Be forewarned advertising your channel in chat will not be tolerated, you will be warned once then lose your playing privileges.
 
 ### SFW policy
 We want to keep our community Save for Work (SFW) so any song deemed Not Safe for Work (NSFW) are not allowed.
