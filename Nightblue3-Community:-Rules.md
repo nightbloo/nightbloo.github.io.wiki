@@ -60,6 +60,8 @@ If you are a Producer/Promoter and you want to play your songs here contact one 
 
 For approval you may speak to: Snaky , leaf , Pikachu , dreken. on Dubtrack
 
+List of Approved Producers and Promoters: https://goo.gl/sGrMbB
+
 ### SFW policy
 We want to keep our community Save for Work (SFW) so any song deemed Not Safe for Work (NSFW) are not allowed.
 
