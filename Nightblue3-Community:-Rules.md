@@ -22,6 +22,10 @@ This Page: https://git.io/vWJnY
 * House
 * Trance
 
+### For Producers
+
+If you are a Producer and you want to play your songs here contact one of the managers or above to review your music. If they agree you may be able to play it, but advertising it constantly in the chat should be not done.
+
 ##### Troll songs:
 ###### On Stream:
 Troll songs will be skipped while NightBlue3 is streaming unless he says it’s okay, but don’t plan on them playing that often.
