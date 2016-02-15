@@ -11,6 +11,7 @@ This Page: https://git.io/vWJnY
 * [Genres](#popular-edm-genres): https://git.io/vWJnY#popular-edm-genres
 * [Skiping](#song-skipping): https://git.io/vWJnY#song-skipping
 * [Song Length](#song-length): https://git.io/vWJnY#song-length
+* [For Producers/Promoters] (#for-producers/promoters): https://git.io/vWJnY#for-producers/promoters
 * [SFW](#sfw-policy): https://git.io/vWJnY#sfw-policy
 * [Miscellaneous](#miscellaneous): https://git.io/vWJnY#miscellaneous
 
