@@ -80,6 +80,7 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * Please keep the spam & emote/emoji spam to a minimum.
 * AMV's will get skipped.
 * Don't impersonate other people.(may result in a ban)
+* Baiting people into breaking the rules will result in a ban/mute for you.
 * Do not advertise your community.
 * Do not play or self-promote any of your own music or videos.
 * Do not ask for skips. 
