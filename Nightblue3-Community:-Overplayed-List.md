@@ -6,8 +6,7 @@ When Nightblue3 is streaming the OP list is not in effect but please understand 
 (Songs marked with ## are newer added songs that have a higher chance to get skipped than the older ones)
 
 * Abstract - Neverland (ft. Ruth B) prod. by Blulake ##
-* Alan Walker - Fade
-* Alan Walker - Faded (All versions)
+* Alan Walker - Faded (All versions) ##
 * AronChupa - I'm an Albatraoz
 * ASAP Music - Epic Sax Guy (Cruzo Remix)
 * Avicii - Waiting For Love
