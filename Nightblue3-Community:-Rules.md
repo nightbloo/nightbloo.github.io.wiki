@@ -45,10 +45,10 @@ If your song gets skipped by NightBlue3 during the stream, there isn’t anythin
 
 ##### Off stream:
 If they are voted terrible by the staff or if they reach a certain amount of negative points (they can be skipped):
-* Under 100 users = -10
-* Under 250 users = -20
-* Under 500 users = -30
-* Under 750 users = -40
+* Under 100 users = -5
+* Under 250 users = -10
+* Under 500 users = -15
+* Under 750 users = -20
 
 ### Song Length
 Songs may not be longer than **6 minutes**.
