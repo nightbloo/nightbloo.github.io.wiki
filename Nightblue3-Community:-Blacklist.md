@@ -21,6 +21,7 @@ Playing a song on this list may result in a **ban**.
 * Tujamo - Booty Bounce (Official Music Video)
 * Wamdue Project - King of my Castle
 * Zhu - Faded (Official Video)
+* Gioni - Trigger (VideoHUB)
 
 All forms of Hardstyle and Nightcore are also included in this list. Some times Nightblue3 will allow one to play but rarely.
 
