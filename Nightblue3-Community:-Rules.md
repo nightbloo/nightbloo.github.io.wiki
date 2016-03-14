@@ -79,6 +79,7 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * Please keep songs with their main lyrics in english as well. Otherwise they have a high chance of being skipped.
 * Please keep the spam & emote/emoji spam to a minimum.
 * AMV's will get skipped.
+* Asking people to downvote the song may result in a Temp. Ban. (15min+)
 * Don't impersonate other people.(may result in a ban)
 * Don't Harass people in the room.
 * Baiting people into breaking the rules will result in a ban/mute for you.
