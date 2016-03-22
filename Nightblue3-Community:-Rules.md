@@ -44,7 +44,7 @@ If NightBlue3 doesn’t like the song for any reason he may skip the song.
 If your song gets skipped by NightBlue3 during the stream, there isn’t anything we can do.
 
 ##### Off stream:
-If they are voted terrible by the staff or if they reach a certain amount of negative points (they can be skipped):
+If they reach a certain amount of negative points (they can be skipped):
 * Under 100 users = -5
 * Under 250 users = -10
 * Under 500 users = -15
