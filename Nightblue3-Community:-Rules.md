@@ -88,6 +88,7 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * Do not ask for skips. 
   * You will get one warning then a 15 minute mute.
   * Asking again after a mute will result in a temporary ban.
+* Saying inappropriate words and advertising other music sites may get you banned by the bot.
 
 > Please understand that we respect your opinion but saying you do not like a song does not add anything of value to the chat. Please just **downvote or mute** the song if you do not like it. Doing other wise will just spam the chat and be treated as having asked for a skip.
 
