@@ -50,6 +50,9 @@ If they reach a certain amount of negative points (they can be skipped):
 * Under 500 users = -15
 * Under 750 users = -20
 
+####### Song History
+If the song has been played in the last 4 hours the song can be skipped without warning.
+
 ### Song Length
 Songs may not be longer than **6 minutes**.
 
