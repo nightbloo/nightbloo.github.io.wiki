@@ -84,6 +84,8 @@ Please know that breaking this rule can result in a permanent ban from the commu
 * AMV's will get skipped.
 * Asking people to downvote the song may result in a Temp. Ban. (15min+)
 * Don't impersonate other people.(may result in a ban)
+* Do no Multiaccount
+* Dont use any textbots in the room (results in a ban for the bot).
 * Don't Harass people in the room.
 * Baiting people into breaking the rules will result in a ban/mute for you.
 * Do not advertise your community.
