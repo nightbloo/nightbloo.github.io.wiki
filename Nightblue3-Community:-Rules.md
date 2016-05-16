@@ -67,7 +67,7 @@ For approval you may speak to: Snaky , leaf , Pikachu , dreken. on Dubtrack
 List of Approved Producers and Promoters: https://goo.gl/sGrMbB
 
 ### SFW policy
-We want to keep our community Save for Work (SFW) so any song deemed Not Safe for Work (NSFW) are not allowed.
+We want to keep our community Safe for Work (SFW) so any song deemed Not Safe for Work (NSFW) are not allowed.
 
 > **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
 
