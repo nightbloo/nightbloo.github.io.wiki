@@ -62,7 +62,7 @@ We have a hard cap on the song length of 6 minutes and 30 seconds because we und
 
 If you are a Producer/Promoter and you want to play your songs here contact one of the managers or above to review your music. If they agree you will be able to play your music. Be forewarned advertising your channel in chat will not be tolerated, you will be warned once then lose your playing privileges.
 
-For approval you may speak to: Snaky , leaf , Pikachu. on Dubtrack
+For approval you may speak to: Snaky , leaf , Dee Spyder. on Dubtrack
 
 List of Approved Producers and Promoters: https://goo.gl/sGrMbB
 
