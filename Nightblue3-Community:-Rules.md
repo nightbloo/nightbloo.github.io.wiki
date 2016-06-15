@@ -1,10 +1,10 @@
 # NightBlue3 Dubtrack Community Rules
 
-* This community plays **TRAP**, **Chill** and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
+* This community plays **TRAP**, **Chill**, and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
 
-* Please understand that we have a [[blacklist|Nightblue3-Community:-Blacklist]], songs on this list will be skipped with out warning.
+* Please understand that we have a [[blacklist|Nightblue3-Community:-Blacklist]], songs on this list will be skipped without warning.
 
-* Ear Rape songs result in a permanent ban from the Community(even if only queued).
+* Ear Rape songs result in a permanent ban from the Community, even if only queued.
 
 * Nightcore and Hardstyle songs will be skipped.
 
