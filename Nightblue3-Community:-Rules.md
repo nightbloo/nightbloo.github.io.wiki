@@ -38,7 +38,7 @@ Please refrain from doing any of the following:
 ### Troll songs
 ###### On Stream
 * Kappa and Troll songs have a highly likelihood of being removed or skipped by NightBlue3 without prior approval.
-* Kappa and troll songs can be added to the queue 2 hours before the stream starts.
+* Kappa and troll songs can be added to the queue **ONCE THE STREAM STARTS**
 * We recommend queuing more than 1 song to prevent losing your spot in case your troll/kappa song is removed.
 
 ###### Off Stream:
@@ -52,7 +52,8 @@ Please refrain from doing any of the following:
 * Mods will always remove earrape and anything that isn't music from the queue. 
 * All genres are "allowed" during stream
 * If NightBlue3 doesn’t like the song for any reason he may skip the song. You will not get your spot back if this happens.
-* Occasionally NightBlue3 will ask for good music. Mods in this case will clear the queue of any music unfit for stream.
+* Songs below a certain threshold of quality will be removed from queue without warning.
+* If a mod removes your song and you lose your spot as a result, you will not get it back.
 
 ###### Off stream:
 When songs reach a certain threshold of downvotes, they may be skipped
