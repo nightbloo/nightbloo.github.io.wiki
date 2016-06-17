@@ -33,7 +33,7 @@ Please refrain from doing any of the following:
 * Baiting other users into breaking rules.
 * Advertising your community
 * Advertising other music sites
-* Playing or self-promoting any of your own music or videos without prior approval. **See Producers/Promoters**
+* Playing any music you have created. **See Producers/Promoters**
 
 ### Troll songs
 ###### On Stream
@@ -71,10 +71,10 @@ If the song has been played in the last 4 hours the song can be skipped without 
 * We highly prefer that you keep your songs under 6 minutes. We understand that some songs will go past this limit.
 
 ### For Producers and Promoters
-If you are a producer or promoter and you want to play your songs in our room, PM **Snaky**, **leaf**, or **Dee_Spyder** on Dubtrack for approval.
+We no longer allow producers to play their music in our room. Promoters are still allowed.
 
+* If we decide the music you are promoting is below a certain quality threshold, we will remove it without warning.
 * Advertising your channel in chat will not be tolerated, you will be warned once then lose your playing privileges.
-* List of Approved Producers and Promoters: https://goo.gl/sGrMbB
 
 ### SFW policy
 We want to keep our community Safe For Work**(SFW)** so any songs deemed Not Safe For Work**(NSFW)** are not allowed.
