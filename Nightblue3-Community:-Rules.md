@@ -6,7 +6,7 @@
 
 * **Hardstyle** songs will be skipped.
 
-* **Nightcore** songs are allowed, but have a high likelihood of being skipped if they are non-theme, or of poor quality.
+* **Nightcore** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
 
 
 ### Quick Links
