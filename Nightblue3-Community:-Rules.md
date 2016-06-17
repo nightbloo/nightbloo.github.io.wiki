@@ -2,11 +2,11 @@
 
 * This community plays **TRAP**, **Chill**, and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
 
-* Please understand that we have a [[blacklist|Nightblue3-Community:-Blacklist]], songs on this list will be skipped without warning.
+* Please understand that we have a **[[blacklist|Nightblue3-Community:-Blacklist]]**, songs on this list will be skipped without warning.
 
 * Ear Rape songs result in a **permanent ban** from the Community, even if only queued.
 
-* Nightcore and Hardstyle songs will be skipped.
+* **Nightcore** and **Hardstyle** songs will be skipped.
 
 
 ### Quick Links
