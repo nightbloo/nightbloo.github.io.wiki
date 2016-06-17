@@ -4,7 +4,7 @@
 
 * Please understand that we have a [[blacklist|Nightblue3-Community:-Blacklist]], songs on this list will be skipped without warning.
 
-* Ear Rape songs result in a permanent ban from the Community, even if only queued.
+* Ear Rape songs result in a **permanent ban** from the Community, even if only queued.
 
 * Nightcore and Hardstyle songs will be skipped.
 
