@@ -74,7 +74,7 @@ If the song has been played in the last 4 hours the song can be skipped without 
 We no longer allow producers to play their music in our room. Promoters are still allowed.
 
 * If we decide the music you are promoting is below a certain quality threshold, we will remove it without warning.
-* Advertising your channel in chat will not be tolerated, you will be warned once then lose your playing privileges.
+* Advertising your channel in chat will not be tolerated, you will be warned once then lose your promoting privileges.
 
 ### SFW policy
 We want to keep our community Safe For Work**(SFW)** so any songs deemed Not Safe For Work**(NSFW)** are not allowed.
