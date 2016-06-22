@@ -22,3 +22,6 @@ You will then be given RDJ by NBB.
 
 > Do know what this auto linking is depended on the twitch api. If the twitch api is down/slow it may not work. If you just subscribed to NightBlue3 the twitch api may not reflect that immediately. Give it some time and try again.
 
+##### Short links
+This Page: https://git.io/voXqA
+* How to: https://git.io/voXqA#how-to-get-resident-dj-on-dubtrack
