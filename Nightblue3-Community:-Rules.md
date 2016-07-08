@@ -88,7 +88,6 @@ We want to keep our community Safe For Work**(SFW)** so any songs deemed Not Saf
 * Posting images in chat requires 10 dubs. The bot will mute you for 5 minutes if you have less.
 * English is the only allowed language in chat.
 * Keep the spam to a minimum. This includes emote spam.
-* AMVs will be skipped.
 * Trying to evade a ban will result in all accounts being permanently banned.
 * Linking other music sites or Dubtrack rooms will result in a permanent ban.
 
