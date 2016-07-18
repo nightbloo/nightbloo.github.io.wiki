@@ -34,6 +34,7 @@ Please refrain from doing any of the following:
 * Advertising your community
 * Advertising other music sites
 * Playing any music you have created. **See Producers/Promoters**
+* Play Amv's(Spoilers and often dont use the music title)
 
 ### Troll songs
 ###### On Stream
