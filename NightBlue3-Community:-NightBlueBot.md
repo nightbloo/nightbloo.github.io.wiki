@@ -1,3 +1,4 @@
-* Short link: https://git.io/v67kH
+_Under construction, come back later!_
 
-// Add information about NightBlueBot as well if you can :)
+##### Short links
+This page: https://git.io/v67kH
