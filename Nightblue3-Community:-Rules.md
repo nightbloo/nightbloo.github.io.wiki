@@ -93,6 +93,7 @@ We want to keep our community Safe For Work**(SFW)** so any songs deemed Not Saf
 * Keep the spam to a minimum. This includes emote spam.
 * Trying to evade a ban will result in all accounts being permanently banned.
 * Linking other music sites or Dubtrack rooms will result in a permanent ban.
+* Don't be a douche. Where rules do not prevail, common sense shall. The administration has explicit discretion to apply their judgment on this as they see fit.
 
 ##### Saying Negative Things About A Song
 > Please understand that we respect your opinion but saying you do not like a song does not add anything of value to the chat. Please just **downvote or mute** the song if you do not like it. Doing otherwise will just spam the chat and be treated as having asked for a skip.
