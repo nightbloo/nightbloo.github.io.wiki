@@ -35,7 +35,7 @@ Please refrain from doing any of the following:
 * Advertising other music sites
 * Play songs where the main language isn't English (snippets and samples are fine)
 * Playing any music you have created. **See Producers/Promoters**
-* Play Amv's(Spoilers and often dont use the music title)
+
 
 ### Troll songs
 ###### On Stream
@@ -46,16 +46,16 @@ Please refrain from doing any of the following:
 ###### Off Stream:
 * Kappa and troll songs are not allowed off stream
 * If you have 2 kappa/troll songs in a row you will be removed from queue.
-* After stream ends mods will clean the queue of troll songs so queue a normal song right after your troll/kappa song or you will lose your spot. 
+* After stream ends staff will clean the queue of troll songs so queue a normal song right after your troll/kappa song or you will lose your spot. 
 * Queuing a hate speech or racist song will result in a permanent ban with no warning
 
 ### Song Skipping
 ###### During stream:
-* Mods will always remove earrape and anything that isn't music from the queue. 
+* Staff will always remove earrape and anything that isn't music from the queue. 
 * All genres are "allowed" during stream
 * If NightBlue3 doesn’t like the song for any reason he may skip the song. You will not get your spot back if this happens.
 * Songs below a certain threshold of quality will be removed from queue without warning.
-* If a mod removes your song and you lose your spot as a result, you will not get it back.
+* If a staff removes your song and you lose your spot as a result, you will not get it back.
 
 ###### Off stream:
 When songs reach a certain threshold of downvotes, they may be skipped
