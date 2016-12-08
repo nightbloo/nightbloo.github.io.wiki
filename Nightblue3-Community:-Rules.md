@@ -2,12 +2,13 @@
 
 * This community plays **TRAP**, **Chill**, and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
 
-* Ear Rape songs result in a **permanent ban** from the Community, even if only queued.
+* **Strictly** NO NSFW and jump scare/ear rape songs, please. 
 
 * **Hardstyle** songs will be skipped.
 
-* **Nightcore** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
+* **Nightcore/AMV** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
 
+* **10k+ DUBS GRANTS RDJ ^-^ **
 
 ### Quick Links
 This Page: https://git.io/vWJnY
