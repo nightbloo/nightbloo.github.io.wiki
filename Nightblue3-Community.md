@@ -14,5 +14,4 @@ The Nightblue3 Community has a few other places to hang out.
 * Twitter: https://twitter.com/nightbloo
 * YouTube: https://www.youtube.com/user/Nightblue3
 * Curse: https://curse.com/invite/WbLawcdGVkSEreu76bZQ8A
-* Teamspeak IP: ts3.deserte.eu
 * Dubtrack: https://www.dubtrack.fm/join/nightblue3
