@@ -13,5 +13,6 @@ The Nightblue3 Community has a few other places to hang out.
 * Facebook: https://www.facebook.com/Nightblue3LoL
 * Twitter: https://twitter.com/nightbloo
 * YouTube: https://www.youtube.com/user/Nightblue3
+* Teamspeak: weebnation.mainvoice.info
 * Curse: https://curse.com/invite/WbLawcdGVkSEreu76bZQ8A
 * Dubtrack: https://www.dubtrack.fm/join/nightblue3
