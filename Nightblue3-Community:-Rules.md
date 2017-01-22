@@ -8,7 +8,7 @@
 
 * **Nightcore/AMV** songs are NOT allowed anymore.
 
-* **10k+ DUBS GRANTS RDJ ^-^ **
+* **10k+ DUBS GRANTS RDJ ^-^**
 
 * The queue will be **locked** more often, especially if the quality of songs are consistently bad/troll during stream.
 
