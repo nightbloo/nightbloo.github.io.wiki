@@ -6,9 +6,11 @@
 
 * **Hardstyle** songs will be skipped.
 
-* **Nightcore/AMV** songs are allowed, but have a high likelihood of being skipped if they do not follow theme, or are of poor quality.
+* **Nightcore/AMV** songs are NOT allowed anymore.
 
 * **10k+ DUBS GRANTS RDJ ^-^ **
+
+* The queue will be **locked** more often, especially if the quality of songs are consistently bad/troll during stream.
 
 ### Quick Links
 This Page: https://git.io/vWJnY
