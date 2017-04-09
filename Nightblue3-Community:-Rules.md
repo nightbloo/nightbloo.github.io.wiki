@@ -1,106 +1,115 @@
-# NightBlue3 Dubtrack Community Rules
-
-* This community plays **TRAP**, **Chill**, and **EDM**. Other genres have a high chance of being skipped so please follow the guidelines.
-
-* **Strictly** NO NSFW and jump scare/ear rape songs, please. 
-
-* **Hardstyle** songs will be skipped.
-
-* **Nightcore/AMV** songs are NOT allowed anymore.
-
-* **10k+ DUBS GRANTS RDJ ^-^**
-
-* The queue will be **locked** more often, especially if the quality of songs are consistently bad/troll during stream.
-
+# Nightblue3 Dubtrack Room Rules
+These are the rules and guidelines for the [Nightblue3 Dubtrack room](https://www.dubtrack.fm/join/nightblue3).  
+Rules may be changed at any time. Ignorance doesn't protect from punishment.
+ 
 ### Quick Links
-This Page: https://git.io/vWJnY
-* **Do Nots:** https://git.io/vWJnY#do-nots
+* **This Page:** https://git.io/vWJnY
+* **Song Rules:** https://git.io/vWJnY#song-rules
 * **Skipping:** https://git.io/vWJnY#song-skipping
-* **Song Length:** https://git.io/vWJnY#song-length
-* **Producers/Promoters:** https://git.io/vWJnY#for-producers-and-promoters
-* **NSFW Policy:** https://git.io/vWJnY#sfw-policy
-* **Miscellaneous:** https://git.io/vWJnY#miscellaneous
-
-
+* **Producers & Promoters:** https://git.io/vWJnY#producers-and-promoters
+* **Community Guidelines:** https://git.io/vWJnY#community-guidelines
+* **Do Nots:** https://git.io/vWJnY#do-nots
+* **SFW Policy:** https://git.io/vWJnY#sfw-policy
+* **Asking for skips:** https://git.io/vWJnY#asking-for-skips
+* **Bad-mouthing songs:** https://git.io/vWJnY#bad-mouthing-songs
+ 
+## Song Rules
+The staff will remove or skip songs at their own discretion following these rules.  
+A song must follow **all** rules to be acceptable. That means Nightcore and AMVs have to be on genre!
+* Genres: **EDM** and **Trap**
+    * **Hardstyle** is NOT allowed.
+    * **Nightcore** is allowed.
+    * **Chill** is allowed if it has EDM elements and is not too chill.
+        * [Stephen - Crossfire](https://www.youtube.com/watch?v=dErT7dz2Y24) is fine
+        * [The Chainsmokers - Don't Let Me Down (Illenium Remix)](https://www.youtube.com/watch?v=fBPWW_Qo3b8) is fine
+        * [EDEN - Billie Jean](https://www.youtube.com/watch?v=cyDOUPz0hpA) is not
+        * [Subtract - Falling](https://www.youtube.com/watch?v=s9R3XIHLqgs) is not
+* Language: **English** or **Japanese** (samples and snippets of other languages are fine)
+* **AMVs** (Anime Music Videos) are allowed.
+* **Troll songs** are allowed on stream. See [troll songs](#troll-songs) for further rules.
+* **Ear rape/jump scare** songs are not allowed and will result in a permanent ban.
+* **NSFW** songs are not allowed. This applies to the video and the lyrics of the song and includes racism and hate speech. See [SFW Policy](#sfw-policy).
+* **Politics and Religion:** Songs mustn't address politics or religion.
+* **Song history:** Songs mustn't play again within 6 hours. This applies to different remixes aswell.
+* **Song length** mustn't be longer than 6 minutes and 30 seconds.
+* **Intros and outros** within videos are fine if they:
+    * Have music that complies with the other rules
+    * Don't include advertising talk
+* Songs have to be of a certain **audio quality**. Videos of live performances with bad quality are not allowed.
+* **Producers & Promoters**: See [Producers and Promoters](#producers-and-promoters).
+ 
+#### Changing songs
+> Changing songs is fine in general. However, changing a song in order to avoid its removal will result in a temporary ban from the community and in a permanent ban on further violations. So don't change songs last second to avoid the rules!
+ 
+### Troll songs
+* Troll songs are only allowed **on stream**.
+* They can be added to the queue **once the stream starts**.  
+* Troll songs don't have to be on genre. However, they have to follow the other [rules](#song-rules).
+* Troll songs will most likely be skipped by Nightblue3.
+ 
+### Song skipping
+* Songs that don't comply with the [song rules](#song-rules) will be removed from the queue or skipped if they play. We recommend queuing more than 1 song to not lose your spot if a song is removed.
+* You will not get your spot back if your song is skipped.
+* Individual punishments for not following the rules may be issued.
+* Don't ask for skips in chat. See [asking for skips](#asking-for-skips).
+#### On stream:
+Staff will remove songs, but only Nightblue3 skips songs. He may do so for any reason.  
+If there are too many skips staff will lock the queue. Only resident DJs and above can play when queue is locked.
+#### Off stream:
+Songs that reach a certain downvote threshold will be skipped by the staff.  
+These thresholds are based on the number of users:
+* 0 - 100 users:  5 downvotes
+* 101 - 250 users: 10 downvotes
+* 251 - 500 users: 15 downvotes
+* 501+ users: 20 downvotes
+ 
+### Producers and Promoters
+**Producers** playing their own music are not allowed.  
+**Promoters** that upload music produced by others than themselves are allowed to play music from their channel. However:
+* Promoted music below a certain quality threshold will be removed from the queue.
+* Advertising your channel is not allowed. Doing so will result in a warning and in a ban on further violations.
+ 
+## Community Guidelines
+These guidelines apply to the chat and user profiles (username and avatar) within the Nightblue3 Dubtrack room.  
+Individual punishments for not following the guidelines may be issued. The staff has explicit discretion to apply their judgement on this as they see fit.
+> We're here to have fun within the community and listen to music together. We're not here to argue over rules or to find loop holes in them. Where rules do not prevail, common sense shall. Staff members have the power to issue warnings for something even if it's not included in the rules. Ignoring warnings may result in mutes or bans.
+ 
 ### Do Nots
 Please refrain from doing any of the following:
-* Asking for skips.
-* Saying negative things about a song **See Miscellaneous**
-* Arguing with staff. **See Miscellaneous**
-* Discussing Politics or Religion.
-* Asking for personal information.
+* Queuing a song not complying with the [song rules](#song-rules).
+* Asking for skips. See [asking for skips](#asking-for-skips).
+* Saying negative things about a song. See [bad-mouthing songs](#bad-mouthing-songs).
+* Chatting in a language other than English.
+* Spamming. This includes emote and image spam. Also refrain from using too much ALL CAPS.
 * Asking for downvotes.
-* Impersonating other users.
+* Discussing politics or religion.
+* Asking for personal information.
+* Impersonating other users or bots.
 * Harassing other users.
-* Using text bots.
+* Using automated text bots or scripts.
 * Baiting other users into breaking rules.
-* Advertising your community
-* Advertising other music sites
-* Play songs where the main language isn't English (snippets and samples are fine)
-* Playing any music you have created. **See Producers/Promoters**
-
-
-### Troll songs
-###### On Stream
-* Kappa and Troll songs have a highly likelihood of being removed or skipped by NightBlue3 without prior approval.
-* Kappa and troll songs can be added to the queue **ONCE THE STREAM STARTS**
-* We recommend queuing more than 1 song to prevent losing your spot in case your troll/kappa song is removed.
-
-###### Off Stream:
-* Kappa and troll songs are not allowed off stream
-* If you have 2 kappa/troll songs in a row you will be removed from queue.
-* After stream ends staff will clean the queue of troll songs so queue a normal song right after your troll/kappa song or you will lose your spot. 
-* Queuing a hate speech or racist song will result in a permanent ban with no warning
-
-### Song Skipping
-###### During stream:
-* Staff will always remove earrape and anything that isn't music from the queue. 
-* All genres are "allowed" during stream
-* If NightBlue3 doesn’t like the song for any reason he may skip the song. You will not get your spot back if this happens.
-* Songs below a certain threshold of quality will be removed from queue without warning.
-* If a staff removes your song and you lose your spot as a result, you will not get it back.
-
-###### Off stream:
-When songs reach a certain threshold of downvotes, they may be skipped
-
-* 0 to 100 users **=** 5 downvotes
-* 101 to 250 users **=** 10 downvotes
-* 251 to 500 users **=** 15 downvotes
-* 501+ users **=** 20 downvotes
-
-###### Song History
-If the song has been played in the last 4 hours the song can be skipped without warning.
-
-### Song Length
-* Songs may not be longer than **6 minutes and 30 seconds**.
-* We highly prefer that you keep your songs under 6 minutes. We understand that some songs will go past this limit.
-
-### For Producers and Promoters
-We no longer allow producers to play their music in our room. Promoters are still allowed.
-
-* If we decide the music you are promoting is below a certain quality threshold, we will remove it without warning.
-* Advertising your channel in chat will not be tolerated, you will be warned once then lose your promoting privileges.
-
-### SFW policy
-We want to keep our community Safe For Work**(SFW)** so any songs deemed Not Safe For Work**(NSFW)** are not allowed.
-
-> **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.
-
-> Banned nsfw channels: WaifuWednesday/HentaiDude
-
-* Breaking this rule can result in a permanent ban from the community.
-**This also applies to chat and user avatars!**
-
-### Miscellaneous
-* Posting images in chat requires 10 dubs. The bot will mute you for 5 minutes if you have less.
-* English is the only allowed language in chat.
-* Keep the spam to a minimum. This includes emote spam.
-* Trying to evade a ban will result in all accounts being permanently banned.
-* Linking other music sites or Dubtrack rooms will result in a permanent ban.
-* Don't be a douche. Where rules do not prevail, common sense shall. The administration has explicit discretion to apply their judgment on this as they see fit.
-
-##### Saying Negative Things About A Song
+* Advertising another community.
+* Advertising other music sites.
+* Use multiple accounts and gaining advantages by doing so (playing more songs, giving multiple props).
+ 
+### SFW Policy
+We want to keep our community **SFW** (Safe For Work). So songs and chat messages or user profiles deemed **NSFW** (Not Safe For Work) are not allowed!
+> **NSFW**: Content that includes anyone or anything actively involved in a sexual manner in a video. For example, men/women indecently exposed with garments less than normal outside bikinis or swimming accessories, sexual harassment, hate speech (racial slurs, sexual slurs) or overtly violent and offensive videos showcasing someone or thing getting hurt or killed.  
+Banned NSFW channels: WaifuWednesday, HentaiDude  
+Breaking the SFW policy can result in a permanent ban from the community.
+ 
+### Asking for skips
+We use downvotes to skip songs (see [song skipping](#song-skipping)).
+> So please don't ask for skips in chat since it doesn't add any value to chat. Doing so will result in a warning or mute.
+ 
+### Bad-mouthing songs
 > Please understand that we respect your opinion but saying you do not like a song does not add anything of value to the chat. Please just **downvote or mute** the song if you do not like it. Doing otherwise will just spam the chat and be treated as having asked for a skip.
-
-##### Arguing With Staff
-> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM Dee Spyder. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face **punishment even if you are a resident dj**.
+ 
+### Arguing with staff
+> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM Dee Spyder. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face **punishment even if you are a resident DJ.**
+ 
+### Miscellaneous
+* Posting images in chat requires at least 10 dubs. NightblueBot will mute you for 5 minutes if you have less.
+* NightblueBot will also mute you for typing in ALL CAPS if you have less than 10 dubs.
+* Linking other music sites or Dubtrack rooms will result in a permanent ban.
+* Trying to evade a ban will result in all accounts being permanently banned.
