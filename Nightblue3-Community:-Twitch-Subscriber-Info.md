@@ -1,6 +1,6 @@
 # Nightblue3 Community Twitch Subscriber Info
 
-We give NightBlue3 twitch subs Resident DJ (RDJ) in our dubtrack room. If you are not a subscriber you can subscribe to NightBlue3 [here](https://twitch.tv/nightblue3/subscribe).
+We give NightBlue3 twitch subs Resident DJ (RDJ) in our Plug.DJ room. If you are not a subscriber you can subscribe to NightBlue3 [here](https://twitch.tv/nightblue3/subscribe).
 
 Being a Resident DJ has some perks:
 * Can play in locked queues.
@@ -10,13 +10,13 @@ Being a Resident DJ has some perks:
 * Get a poro icon in our Room CSS.
 
 ## How to get Resident DJ on Dubtrack
-* [**Link here**](https://nightbluebot.larry1123.net/auth/twitch/)
+* [**Link here**](https://plugdj.info/auth/twitch)
 
 To get Resident DJ all you need to do is use our friendly room bot NightBlueBot (NBB).
 
-She has a webpage that you can use [https://nightbluebot.larry1123.net/auth/twitch/](https://nightbluebot.larry1123.net/auth/twitch/). Just go to that page, approve the twitch app.
+She has a webpage that you can use [https://plugdj.info/auth/twitch](https://plugdj.info/auth/twitch). Just go to that page, approve the twitch app.
 
-Then use the !twitchlink command shown on the page in the Dubtrack room chat so that NBB can know what your dubtrack account is.
+Then use the !twitchlink command shown on the page in the Plug.DJ room chat so that NBB can know what your Plug.DJ account is.
 
 You will then be given RDJ by NBB.
 
