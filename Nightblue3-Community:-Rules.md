@@ -1,5 +1,5 @@
 # Nightblue3 Plug.DJ Room Rules
-These are the rules and guidelines for the [Plug.dj Dubtrack room](https://plug.dj/nightblue).  
+These are the rules and guidelines for the [Plug.dj room](https://plug.dj/nightblue).  
 Rules may be changed at any time. Ignorance doesn't protect from punishment.
  
 ### Quick Links
@@ -109,10 +109,8 @@ We use "Meh's" to skip songs off stream (see [song skipping](#song-skipping)).
 > Please understand that we respect your opinion, but voicing a negative opinion about a song does not add anything of value to the chat. Please just **Meh and mute** the song if you do not like it. Doing otherwise will be considered spam in the chat and be treated as having asked for a skip.
  
 ### Arguing with staff
-> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please PM Dee Spyder. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face **punishment even if you are a resident DJ.**
+> We understand that you may not agree with the what or how the staff are doing their job. Arguing with the staff in chat or trash talking them will do no good. Please PM the staff member you have a disagreement and try to resolve the problem. If you have an issue with a staff member, please DM Dee_Spyder(Dee_Spyder#2375) or Laquett(Laquett#1006) on discord. If you disrespect the staff, ignore warnings or request from staff, or are trying to disrupt the actions of the staff you will face **punishment even if you are a resident DJ.**
  
 ### Miscellaneous
-* Posting images in chat requires at least 10 dubs. NightblueBot will mute you for 5 minutes if you have less.
-* NightblueBot will also mute you for typing in ALL CAPS if you have less than 10 dubs.
 * Linking other music sites or Plug.DJ rooms will result in a permanent ban.
 * Trying to evade a ban will result in all accounts being permanently banned.
