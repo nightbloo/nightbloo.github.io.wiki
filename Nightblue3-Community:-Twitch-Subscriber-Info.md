@@ -9,7 +9,7 @@ Being a Resident DJ has some perks:
 * Keep RDJ even if you are no longer a twitch subscriber.
 * Get a poro icon in our Room CSS.
 
-## How to get Resident DJ on Dubtrack
+## How to get Resident DJ on Plug.DJ
 * [**Link here**](https://plugdj.info/auth/twitch)
 
 To get Resident DJ all you need to do is use our friendly room bot NightBlueBot (NBB).
@@ -24,4 +24,4 @@ You will then be given RDJ by NBB.
 
 ##### Short links
 This Page: https://git.io/voXqA
-* How to: https://git.io/voXqA#how-to-get-resident-dj-on-dubtrack
+* How to: https://git.io/voXqA#how-to-get-resident-dj-on-plug.dj
