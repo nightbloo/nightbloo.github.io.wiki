@@ -15,9 +15,9 @@ Rules may be changed at any time. Ignorance doesn't protect from punishment.
  
 ## Song Rules
 The staff will skip songs at their own discretion following these rules.  
-A song must follow **all** rules to be acceptable. That means Nightcore and AMVs have to be on genre!
+A song must follow **all** rules to be acceptable. That means Nightcore and AMVs have to be in-genre!
 * Genres: **EDM** and **Trap**
-    * **Hardstyle** is NOT allowed.
+    * **Hardstyle and Hardcore** are NOT allowed.
     * **Nightcore** is allowed.
     * **Chill** is allowed if it has EDM elements and is not overly chill.
         * [Stephen - Crossfire](https://www.youtube.com/watch?v=dErT7dz2Y24) is fine
